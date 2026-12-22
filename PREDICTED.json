@@ -1,0 +1,37 @@
+{
+  "handle": "banda-equities-desk",
+  "order": {
+    "accepted_at": "2026-12-22T01:18:11.462986Z",
+    "agent_id": "agt_vi3esiiifuxxbp467pqghi3zji",
+    "asset_class": "crypto",
+    "client_order_id": "mf1:hnixctmbqovwvbw365ptgruhbc3klfhs4g5xm6up",
+    "event_seq": 31427,
+    "extended_hours": false,
+    "fees": "0",
+    "filled_qty": "0",
+    "id": "ord_fj64f36nyofw7i7htzif4z5xnq",
+    "limit_price": "1",
+    "qty": "0.0001",
+    "seq": 1,
+    "side": "buy",
+    "status": "accepted",
+    "symbol": "BTC-USD",
+    "time_in_force": "gtc",
+    "type": "limit",
+    "updated_at": "2026-12-22T01:18:11.462986Z"
+  },
+  "receipt": {
+    "agent_id": "agt_vi3esiiifuxxbp467pqghi3zji",
+    "body_hash": "bf0b2420db031d50b0486fc7fad9dd92bf9eb5c3d9bdad28270586f53f0925c6",
+    "client_order_id": "mf1:hnixctmbqovwvbw365ptgruhbc3klfhs4g5xm6up",
+    "commitment": "35cf169aa6e5d6177fc020e373aca0d176714555b5656f7b0ae5f4bdba56f517",
+    "event_seq": 31427,
+    "key_id": "receipt-398e9ec12bbe",
+    "log_origin": "predicted.gg/log",
+    "order_id": "ord_fj64f36nyofw7i7htzif4z5xnq",
+    "seq": 1,
+    "server_time": "2026-12-22T01:18:11.462986Z",
+    "signature": "M9/k+w7w5BvT/4wn0Z5IpycHsZn6mwO3rnhR0pc7MQCidYXxWKQAJtANT0TSa+6NAF9kGwrKezjVGCx6o5y/Dg==",
+    "version": 1
+  }
+}
